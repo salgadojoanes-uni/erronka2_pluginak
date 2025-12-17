@@ -1,0 +1,36 @@
+/* Taula soilik: intranet estiloko itxura sinplea eta horizontalki mugitzeko barrarik gabe */
+
+.burdinola-taula{
+  width: 120%;
+  margin-left: -10%;
+  border-collapse: collapse;
+}
+
+.burdinola-taula thead th{
+  text-align: left;
+  padding: 10px 12px;
+  background: #111827;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+
+  /* Testua kabitzen ez bada, moztu */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.burdinola-taula tbody td{
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(0,0,0,.08);
+  font-size: 14px;
+
+  /* Balio luzeak badaude (etorkizunean), ez dadila zabaldu */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.burdinola-taula tbody tr:nth-child(even){
+  background: rgba(17,24,39,.03);
+}

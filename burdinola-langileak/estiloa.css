@@ -1,0 +1,118 @@
+/* =========================
+   TAULA
+   ========================= */
+
+.burdinola-taula{
+  width: 120%;
+  margin-left: -10%;
+  border-collapse: collapse;
+}
+
+.burdinola-taula thead th{
+  text-align: left;
+  padding: 10px 12px;
+  background: #111827;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.burdinola-taula tbody td{
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(0,0,0,.08);
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.burdinola-taula tbody tr:nth-child(even){
+  background: rgba(17,24,39,.03);
+}
+
+
+/* =========================
+   INPRIMAKIA
+   Izena+Abizenak / DNI+Telefonoa / Departamentua+Data
+   ========================= */
+
+.burdinola-inprimakia,
+.burdinola-inprimakia *{
+  box-sizing: border-box;
+}
+
+.burdinola-inprimakia{
+  max-width: 760px;
+  margin: 18px auto 14px;
+  padding: 14px 16px;
+  border: 1px solid rgba(0,0,0,.10);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+}
+
+.burdinola-inprimakia-sarea{
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas:
+    "izena abizenak"
+    "dni telefonoa"
+    "departamentua alta_data";
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.bl-izena{ grid-area: izena; }
+.bl-abizenak{ grid-area: abizenak; }
+.bl-dni{ grid-area: dni; }
+.bl-telefonoa{ grid-area: telefonoa; }
+.bl-departamentua{ grid-area: departamentua; }
+.bl-alta-data{ grid-area: alta_data; }
+
+.burdinola-inprimakia-sarea > label{
+  min-width: 0;
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.burdinola-inprimakia input{
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  border: 1px solid rgba(0,0,0,.16);
+  border-radius: 10px;
+  font-size: 14px;
+  background: #fff;
+}
+
+.burdinola-inprimakia input:focus{
+  outline: none;
+  border-color: rgba(17,24,39,.55);
+  box-shadow: 0 0 0 3px rgba(17,24,39,.12);
+}
+
+.burdinola-botoia{
+  padding: 11px 14px;
+  border: 0;
+  border-radius: 10px;
+  background: #111827;
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.burdinola-botoia:disabled{
+  opacity: .7;
+  cursor: not-allowed;
+}
+
+.burdinola-mezua{
+  margin-top: 10px;
+  font-size: 14px;
+  color: #111827;
+}

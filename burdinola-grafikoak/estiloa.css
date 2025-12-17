@@ -1,0 +1,123 @@
+/* Kutxa orokorra */
+.burdinola-graf-kutxa{
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px;
+  box-sizing: border-box;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  background: #fff;
+}
+
+/* Goiburua */
+.burdinola-graf-goiburua{
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #efefef;
+  margin-bottom: 12px;
+}
+
+.burdinola-graf-izenburua h3{
+  margin: 0;
+  font-size: 18px;
+}
+
+.burdinola-graf-izenburua p{
+  margin: 4px 0 0 0;
+  font-size: 13px;
+  opacity: .75;
+}
+
+/* Kontrolak */
+.burdinola-graf-kontrolak{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.burdinola-graf-etiketa{
+  font-size: 13px;
+  opacity: .8;
+}
+
+.burdinola-graf-select{
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #dcdcdc;
+  background: #fff;
+}
+
+.burdinola-graf-botoia{
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #dcdcdc;
+  background: #f7f7f7;
+  cursor: pointer;
+}
+
+.burdinola-graf-botoia:hover{
+  background: #f0f0f0;
+}
+
+/* Mezua */
+.burdinola-graf-oharra{
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #efefef;
+  background: #fafafa;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.burdinola-graf-oharra[data-mota="ongi"]{
+  background: #f3fbf5;
+  border-color: #d9f0df;
+}
+
+.burdinola-graf-oharra[data-mota="abisua"]{
+  background: #fff9ec;
+  border-color: #ffe8b5;
+}
+
+.burdinola-graf-oharra[data-mota="errorea"]{
+  background: #fff3f3;
+  border-color: #ffd6d6;
+}
+
+/* Txartelak (grafikoak) */
+.burdinola-graf-sarea{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.burdinola-graf-txartela{
+  border: 1px solid #efefef;
+  border-radius: 12px;
+  background: #fff;
+  padding: 12px;
+}
+
+.burdinola-graf-titulua{
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Canvasaren kutxa: altuera finkoa, responsive */
+.burdinola-graf-canvas-kutxa{
+  height: 300px;
+  width: 100%;
+}
+
+.burdinola-graf-canvas-kutxa canvas{
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
